@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  frontend:
+    build:
+      context: .
+      args:
+        REACT_APP_API_BASE_URL: http://64.227.182.91:3000
+    ports:
+      - "4000:80"
+    container_name: simple-ecommerce-frontend

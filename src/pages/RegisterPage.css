@@ -1,0 +1,75 @@
+.register-page {
+    max-width: 450px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.register-page h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.register-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.register-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.register-form input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.register-form .error-message {
+    color: #dc3545;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.register-form .success-message {
+    color: #28a745;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.register-form button {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.register-form button:hover {
+    background-color: #0056b3;
+}
+
+.register-page .switch-form {
+    text-align: center;
+    margin-top: 1rem;
+    color: #555;
+}
+
+.register-page .switch-form a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.register-page .switch-form a:hover {
+    text-decoration: underline;
+}
